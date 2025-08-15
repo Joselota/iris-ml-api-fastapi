@@ -1,0 +1,18 @@
+{
+  "model_name": "DecisionTreeClassifier",
+  "dataset": "sklearn.iris",
+  "model_version": "1.0.0",
+  "accuracy_test": 0.9333,
+  "feature_order": [
+    "sepal length (cm)",
+    "sepal width (cm)",
+    "petal length (cm)",
+    "petal width (cm)"
+  ],
+  "target_names": [
+    "setosa",
+    "versicolor",
+    "virginica"
+  ],
+  "sklearn_version": "1.7.1"
+}
